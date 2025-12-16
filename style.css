@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.main-box {
+  background-color: #f2f4f7;
+}
+
+.main-div1 {
+  align-items: center;
+  height: 100vh;
+  justify-content: center;
+  display: flex;
+  max-width: 57%;
+  margin: auto;
+  column-gap: 3em;
+}
+.div1 {
+  max-width: 48%;
+  font-family: "DynaPuff", system-ui;
+  padding-bottom: 10em;
+}
+.div1 h1 {
+  color: blue;
+  margin-bottom: 5px;
+  font-size: 3em;
+}
+.div1 p {
+  font-size: 1em;
+}
+.div2 {
+  max-width: 50%;
+  background-color: white;
+  border-radius: 5px;
+  text-align: center;
+  position: relative;
+  margin-bottom: 3em;
+  box-shadow: 1px 1px 24px #d3d0d0;
+}
+.div2 form {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  justify-content: space-evenly;
+  height: 16em;
+  padding: 0.5em 1em;
+}
+hr {
+  width: 18em;
+}
+.div2 > form > a {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 13px;
+  color: rgb(84, 84, 250);
+}
+.div2 > form > a:link {
+  text-decoration: none;
+}
+.text-box {
+  width: 20em;
+  height: 41px;
+  padding-left: 10px;
+  border-radius: 5px;
+  border: 0.3px solid #f2f4f7;
+}
+.btn1 {
+  width: 21em;
+  height: 34px;
+  background-color: blue;
+  color: white;
+  font-weight: bold;
+  border-color: blue;
+  border-radius: 5px;
+}
+.btn2 {
+  font-weight: bold;
+  width: 12em;
+  height: 3em;
+  background: #06ce06;
+  color: white;
+  border: transparent;
+  border-radius: 5px;
+}
+.div2 > a:link {
+  text-decoration: none;
+  color: black;
+}
+.page-link {
+  font-size: 12px;
+  position: absolute;
+  left: 16%;
+  bottom: -10%;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
